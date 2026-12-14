@@ -1,0 +1,7 @@
+Part_ID,Component_Name,Standard_Spec,Dimensions_mm,Qty,Material,Manufacturing_Process,Notes
+M504-01,Spherical_Geodesic_Gear_G168,ISO_1328-1_Grade_6,D120x120,1,Maraging_Steel_300,SLM_Metal_3D_Print,3-DOF_geodesic_profile_504_steps
+M504-02,Barrel_Cardan_Spline_K24,DIN_5480_Modified,D48x42,2,Steel_40CrNiMoA,5-Axis_CNC_Milling,24x21_barrel_crowned_120Nm
+M504-03,Outer_Spline_Hub_K24,ISO_1328-1_Grade_6,D72x46,2,Steel_40CrNiMoA,Wire_EDM_&_CNC,Internal_24-tooth_mating_hub
+M504-04,Angular_Contact_Bearing,DIN_628_7206B,30x62x16,4,Steel_100Cr6,Standard_Catalog,Combined_radial_axial_120Nm_load
+M504-05,Geodesic_Carrier_Gimbal,ISO_2768-mK,D150x65,1,Titanium_Ti6Al4V,5-Axis_CNC_Milling,3-DOF_kinematic_frame
+M504-06,Dowel_Alignment_Pin,ISO_2338,6x20,6,Hardened_Steel,Standard_Catalog,Zero-backlash_frame_indexing
