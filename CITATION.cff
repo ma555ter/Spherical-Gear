@@ -1,21 +1,21 @@
 cff-version: 1.2.0
-message: "If you use Spherical_Gear_Euler_504 in your research or mechanical design, please cite it using these metadata."
-title: "Spherical_Gear_Euler_504: 3-DOF Klein-Geodesic (G168) & Barrel-Spline (M504) Mechanical Transmissions"
-version: 2.0.0
-doi: 10.5281/zenodo.25024807
-date-released: 2026-12-10
-url: "https://github.com/ma555ter/Spherical-Gear"
-repository-code: "https://github.com{repo}"
+message: "If you use this software or mechanical CAD/CAE models, please cite it as below."
+title: "Spherical_Gear_Euler_504: 3-DOF Klein-Geodesic (G168), Barrel-Spline (M504) & Cell-i Mechanical Solver"
+version: 2.1.0
+date-released: 2026-12-14
 license: MIT
+repository-code: "https://github.com"
+url: "https://euler-kernel.com"
 authors:
-  - alias: "ma555ter"
-    name: "Sergey Loginov"
-    orcid: "https://orcid.org/0009-0004-1837-2053"
+  - family-names: "Loginov"
+    given-names: "Sergey"
+    orcid: "https://orcid.org"
 keywords:
   - spherical-gear
-  - klein-geodesic
+  - geodesic-transmission
   - barrel-spline
-  - 3-dof-transmission
-  - m504-macrocycle
-  - psl2-7
-  - cad-cae
+  - M504
+  - G168
+  - finite-state-machine
+  - mechanical-computer
+  - branchless-assembly

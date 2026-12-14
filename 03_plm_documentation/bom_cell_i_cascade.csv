@@ -1,0 +1,12 @@
+Part_ID,Component_Name,Standard_Spec,Dimensions_mm,Qty_Per_Cell,Material,Notes
+CELL-01,Main_Rotor_Bearing,DIN_625_6800-2RS,10x19x5,2,Steel_100Cr6,Main_shaft_support
+CELL-02,Rocker_Arm_Bearing,DIN_625_MR84ZZ,4x8x3,4,Steel_100Cr6,Parity_and_entropy_pivots
+CELL-03,Cam_Follower_Roller,DIN_625_MR63ZZ,3x6x2.5,2,Steel_100Cr6,Forward_Backward_mod4_tracks
+CELL-04,Bus_Linear_Bearing,LM6UU,6x12x19,2,Steel_Polymer,Main_AD_drive_rod
+CELL-05,DA_Integrator_Clutch,HF0612_OneWay,6x10x12,1,Hardened_Steel,Unidirectional_step_accumulator
+CELL-06,Main_Rotor_Shaft,ISO_h6_Ground_Rod,10x52,1,Stainless_304,Carries_M504_cam_pack
+CELL-07,Return_Spring_AD,DIN_2098_Compression,0.6x8.0x35,1,Spring_Steel,k=0.50_N/mm
+CELL-08,Overload_Damper_Spring,DIN_2098_Compression,1.0x9.0x30,1,Spring_Steel,k=2.50_N/mm_preload_45N
+CELL-09,Entropy_Trigger_Spring,DIN_2097_Extension,0.5x4.5x18,1,Spring_Steel,k=0.60_N/mm_bistable
+CELL-10,Closed_Lock_Pin,DIN_6325_Dowel,5x24,1,Hardened_Steel,Engages_at_phase_3
+CELL-11,Cam_Rotor_Pack,M504_Discretized,D78x22,1,PA12_Nylon_or_SLM,Generated_by_cell_i_cam_integrator.py
